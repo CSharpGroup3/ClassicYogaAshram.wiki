@@ -6,7 +6,7 @@
 5.  [Отчет по 3 итерации](https://github.com/CSharpGroup3/ClassicYogaAshram/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BF%D0%BE-3-%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
 6.  [Отчет по 4 итерации](https://github.com/CSharpGroup3/ClassicYogaAshram/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BF%D0%BE-IV-%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
 7. [Отчет по 5 итерации](https://github.com/CSharpGroup3/ClassicYogaAshram/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BF%D0%BE-V-%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
-8. [Отчет по 8 итерации](https://github.com/CSharpGroup3/ClassicYogaAshram/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BF%D0%BE-V-%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
+8. [Отчет по 8 итерации](https://github.com/CSharpGroup3/ClassicYogaAshram/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BF%D0%BE-VIII-%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
 
 
 
