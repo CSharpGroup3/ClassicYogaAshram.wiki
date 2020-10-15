@@ -1,4 +1,4 @@
-## Задачи на X итерации:<br>
+## Задачи на XI итерации:<br>
 * работа над замечаниями заказчика;
 * Рефакторинг кода;
 * Исправление ошибок и недочетов из чеклиста https://docs.google.com/document/d/1txgPFay9n54VNhvrycOm9HHLyg87GtyrXSvNEsQ510Y/edit?usp=sharing
